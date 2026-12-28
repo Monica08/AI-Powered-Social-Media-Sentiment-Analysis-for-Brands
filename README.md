@@ -1,6 +1,5 @@
-# CAS19-AIML03
- TEAM ID - CAS19
- AI- Powered Social Media Sentiment Anaysis for Brands -AIML03
+
+ AI- Powered Social Media Sentiment Anaysis for Brands 
 
  
 Technical Stack
